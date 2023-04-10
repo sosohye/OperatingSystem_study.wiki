@@ -6,4 +6,6 @@ xv6는 라운드 로빈 알고리즘을 기반으로한 간단한 스케쥴러�
 
 ## Multi-Level Feedback Queue(MLFQ)
 
-- 3-level feedback queue, time quantums of each queue are following this: (time quantum of n_th level queue) = 2 * n + 4 (ticks = 10ms)
+- 3-level feedback queue, time quantums of each queue are following this:
+(time quantum of n_th level queue) = 2 * n + 4 (ticks = 10ms)
+- ds
