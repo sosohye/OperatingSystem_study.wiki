@@ -13,8 +13,18 @@ xv6는 라운드 로빈 알고리즘을 기반으로한 간단한 스케쥴러�
 
 # Implement
 
-- proc.h 의 Per-process state에 Priority level(0~2)을 의미하는 int형 변수 level 추가
-- 
+- mlfq.c
+- trap.c
+- proc.h
+- param.h
+
+- proc.c에 구현된 yield()와 proc.c에 직접 구현한 setPriority() system call의 Wrapper를 sysproc.c의 구현
+
+- 나머지 system call과 그에 맞는 Wrapper는 mlfq.c에 구현
+- syscall.c, syscall.h, user.h, usys.S에 구현한 system call 추가
+
+- defs.h에 새롭게 정의한 함수 명시
+- Makefile에 mlfq.c 컴파일 추가
 
 # Result
 
