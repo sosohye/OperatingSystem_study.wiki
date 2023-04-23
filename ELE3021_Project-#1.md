@@ -24,19 +24,11 @@ xv6는 라운드 로빈 알고리즘을 기반으로한 간단한 스케쥴러�
 - 기존에는 Timer Interrupt가 발생하면 항상 yield()하여 Round-Robin 방식으로 작동하였는데 현재 프로세스의 실행된 시간을 보고 큐의 레벨과 우선순위를 바꾸거나 Global tick을 보고 priority boosting을 하는 방식으로 변경
 - IDT와 인터럽트 핸들러에 새 인터럽트 추가
 
-# Implement
-
-## Scheduler
-
-## System calls
+### System calls
 - proc.c에 구현된 yield()와 proc.c에 직접 구현한 setPriority() system call의 Wrapper를 sysproc.c의 구현
 - 나머지 system call과 그에 맞는 Wrapper는 mlfq.c에 구현
 - syscall.c, syscall.h, user.h, usys.S에 구현한 system call 추가
 
-## etc.
+### etc.
 - defs.h에 새롭게 정의한 함수 명시
 - Makefile에 mlfq.c 컴파일 추가
-
-# Result
-
-# Trouble shooting
